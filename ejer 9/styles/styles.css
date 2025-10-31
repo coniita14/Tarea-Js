@@ -1,0 +1,10 @@
+.movible {
+  width: 150px;
+  height: 80px;
+  background-color: lightcoral;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: margin-left 0.5s;
+  margin-left: 0;
+}
